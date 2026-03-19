@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>Силы землетрясений — 12 уровней</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Силы землетрясений — 12 уровней</h1>
+  <p>Наглядная псевдо‑3D деформация высотного здания и описание ощущений и последствий.</p>
+</header>
+
+<main>
+  <section class="levels-panel">
+    <h2>Уровни землетрясения</h2>
+    <div class="levels-grid" id="levelsGrid"></div>
+  </section>
+
+  <section class="scene-and-info">
+    <div class="scene">
+      <div class="ground"></div>
+      <div class="building-wrapper">
+        <div class="building" id="building">
+          <div class="building-face front">
+            <div class="window-grid" id="frontWindows"></div>
+          </div>
+          <div class="building-face side">
+            <div class="window-grid" id="sideWindows"></div>
+          </div>
+          <div class="cracks" id="cracks"></div>
+        </div>
+      </div>
+    </div>
+
+    <article class="info-panel">
+      <div class="info-header">
+        <h2 id="infoTitle">Выберите уровень землетрясения</h2>
+        <span id="infoMagnitude"></span>
+      </div>
+
+      <div class="info-section">
+        <h3>Что происходит со зданием</h3>
+        <ul id="infoBuilding"></ul>
+      </div>
+
+      <div class="info-section">
+        <h3>Что чувствуют люди</h3>
+        <ul id="infoPeople"></ul>
+      </div>
+
+      <div class="info-section">
+        <h3>Последствия</h3>
+        <ul id="infoEffects"></ul>
+      </div>
+    </article>
+  </section>
+</main>
+
+<footer>
+  Образовательная визуализация. Описания условные и упрощённые.
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
